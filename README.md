@@ -21,8 +21,8 @@
 
 - 🎓 4th-year **Business Information Systems** student at **Westminster International University in Tashkent (WIUT)**
 - 🛠️ Backend & automation developer: I build **multi-tenant SaaS**, **e-commerce storefronts**, **Telegram bots** and **data pipelines**
-- 🏪 I ship online stores for real shops in Uzbekistan on top of the **[dukonline.uz](https://dukonline.uz)** ERP
-- 📚 Building **[TaleemSAT](https://t.me/TaleemSAT)**, an SAT prep platform, and teaching students myself
+- 🏪 I build online stores **and** their mobile apps for real shops in Uzbekistan, on top of the **[dukonline.uz](https://dukonline.uz)** ERP
+- 📱 Websites in **Next.js** on Cloudflare Workers, apps in **Flutter** for iOS and Android, some already live on the App Store and Google Play
 - 🌱 Currently learning **system design** and **Flutter**
 - 💼 Open to **backend / automation developer** roles
 
@@ -33,12 +33,30 @@
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **Mirsklada** <sub>(private)</sub> | Multi-tenant SaaS for inventory and orders in wholesale food retail. It started from my family's wholesale business in Bukhara. Tenants share tables and are kept apart by `tenant_id`, and order confirmation runs as one atomic transaction. | Node.js · Express · TypeScript · React · PostgreSQL · Prisma · Supabase Auth · Docker · Railway |
-| **[TaleemSAT](https://github.com/00015972/TaleemSAT)** | SAT prep platform with interactive timed tests. An AI pipeline turns PDF question banks into structured questions: PDF → page images → Claude vision → checked against the answer key → human review → publish. | Supabase · Trigger.dev · Claude API · PostgreSQL |
-| **[Android Bazar](https://github.com/00015972/androidbazar)** · **[JIP Group](https://github.com/00015972/jip-group_web)** · Original Parfumeria | Online stores for real shops. Products, prices, stock and customer accounts come live from the dukonline.uz Storefront API, and orders go back into the ERP. | Next.js 16 · React 19 · Cloudflare Workers (OpenNext) |
-| **CaseGo** <sub>(private)</sub> | Mobile storefront app for a phone-accessories shop, connected to the dukonline.uz platform. | Flutter · Dart |
-| **[WarehousePro](https://github.com/00015972/warehousepro)** | Warehouse system with purchase and sales orders, automatic stock movements and low-stock alerts. | Django · PostgreSQL 16 · Docker · GitHub Actions · GCP |
+| **[TaleemSAT](https://github.com/00015972/TaleemSAT)** | SAT prep web platform built for a client: timed practice tests, student accounts and progress. Admins import PDF question banks through an AI pipeline (page images → Claude vision → checked against the answer key → human review → publish). | Next.js · Supabase · Drizzle ORM · PostgreSQL · Tailwind · Trigger.dev · Claude API |
 | **@DukonlineERP_bot** | Telegram bot that keeps track of ERP clients and sends payment-deadline reminders. | Google Apps Script · Google Sheets · Telegram Bot API |
-| **[Aurora](https://github.com/00015972/claude-aurora)** | A northern-lights theme plugin for the Claude apps, with contrast checked to WCAG standards. | CSS · Claude plugins |
+
+---
+
+### 🛍️ Stores and apps for dukonline.uz shops
+
+Each shop gets a website, and many also get a mobile app. Products, prices, stock and customer accounts come live from the dukonline.uz ERP's Storefront API, and orders go straight back into the ERP. The storefront key stays on the server, never in the browser or the app bundle.
+
+**Websites:** Next.js 16 · React 19 · Cloudflare Workers (OpenNext)<br>
+**Apps:** Flutter · Dart, for iOS and Android
+
+| Shop | Website | Mobile app |
+| --- | --- | --- |
+| **Kafel Baraka**: tiles and porcelain stoneware | [kafelbaraka.uz](https://kafelbaraka.uz) | ✅ live on the App Store and Google Play |
+| **Zootopiya**: pet shop | [zootopiya.uz](https://zootopiya.uz) (Uzbek and Russian) | ✅ iOS and Android |
+| **Kiddos**: wholesale children's shoes, sold by the box | [kiddosuzbekistan.uz](https://kiddosuzbekistan.uz) | ✅ iOS and Android |
+| **CaseGo**: phone accessories | [casego.uz](https://casego.uz) | ✅ iOS and Android |
+| **Lux-Home** ([lux-home.uz](https://www.lux-home.uz)) | — | ✅ live on the App Store and Google Play |
+| **Android Bazar**: phones, tablets and accessories | [androidbazar.uz](https://androidbazar.uz) · [code](https://github.com/00015972/androidbazar) | — |
+| **JIP Group**: plastic tanks, containers and plumbing | [code](https://github.com/00015972/jip-group_web) | — |
+| **Dubai Express Mobile**: phones priced in dollars, tracked by IMEI | ✅ | — |
+| **Original Parfumeria**: perfume | ✅ | — |
+| **Rayyan Material**: fabrics | ✅ | — |
 
 ---
 
