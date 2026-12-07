@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=190&section=header&text=Hi,%20I'm%20Mirsodiq%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20Automation%20Developer%20·%20Tashkent,%20Uzbekistan&descAlignY=58&descSize=16" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=190&section=header&text=Hi,%20I'm%20Mirsodiq%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20and%20Automation%20Developer%20·%20Tashkent,%20Uzbekistan&descAlignY=58&descSize=16" alt="header" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 4th-year **Business Information Systems** student at **Westminster International University in Tashkent (WIUT)**
+- 🎓 Graduated in **Business Information Systems** from **Westminster International University in Tashkent (WIUT)**
 - 🛠️ Backend & automation developer: I build **multi-tenant SaaS**, **e-commerce storefronts**, **Telegram bots** and **data pipelines**
 - 🏪 I build online stores **and** their mobile apps for real shops in Uzbekistan, on top of the **[dukonline.uz](https://dukonline.uz)** ERP
 - 📱 Websites in **Next.js** on Cloudflare Workers, apps in **Flutter** for iOS and Android, some already live on the App Store and Google Play
@@ -79,19 +79,10 @@ Each shop gets a website, and many also get a mobile app. Products, prices, stoc
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=00015972&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=10" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=00015972&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=10" alt="top languages" />
-</p>
+### 🔥 GitHub streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=00015972&theme=tokyonight&hide_border=true&border_radius=10" alt="streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=00015972&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="activity graph" />
 </p>
 
 ---
